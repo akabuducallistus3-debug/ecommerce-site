@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopVibe - Modern Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">ShopVibe</div>
+        <div class="nav-links">
+            <a href="#" onclick="showSection('home')">Home</a>
+            <a href="#" onclick="showSection('shop')">Shop</a>
+            <a href="#" onclick="showCart()">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to ShopVibe</h1>
+            <p>Premium products at unbeatable prices. Free shipping on orders over $50.</p>
+            <button onclick="showSection('shop')" class="cta-button">Shop Now</button>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="shop-section hidden">
+        <h2>Our Products</h2>
+        <div class="products-grid" id="products-grid">
+            <!-- Products populated by JS -->
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div class="modal-body" id="modal-body">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div id="cart-sidebar" class="cart-sidebar hidden">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <span class="close" onclick="hideCart()">&times;</span>
+        </div>
+        <div id="cart-items" class="cart-items">
+            <!-- Filled by JS -->
+        </div>
+        <div class="cart-total">
+            <strong>Total: $<span id="cart-total">0.00</span></strong>
+        </div>
+        <button onclick="checkout()" class="checkout-btn">Checkout</button>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ShopVibe. All rights reserved. Demo static e-commerce site.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
